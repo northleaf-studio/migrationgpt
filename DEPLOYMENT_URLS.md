@@ -7,7 +7,7 @@ Access MigrationGPT directly without any installation:
 ### 🚀 Primary Deployments
 
 #### Option 1: GitHub Pages (Frontend Demo)
-**URL:** https://bharathk2498.github.io/migrationgpt
+**URL:** https://northleaf-studio.github.io/migrationgpt
 
 **Features:**
 - ✅ No signup required
@@ -66,7 +66,7 @@ Access MigrationGPT directly without any installation:
 
 #### GitHub Codespaces (Full IDE)
 **Access:** 
-1. Go to https://github.com/bharathk2498/migrationgpt
+1. Go to https://github.com/northleaf-studio/migrationgpt
 2. Click **Code** → **Codespaces** → **Create codespace**
 3. Wait 2 minutes
 4. Run: `docker-compose up -d`
@@ -83,7 +83,7 @@ Access MigrationGPT directly without any installation:
 ---
 
 #### StackBlitz (Instant Preview)
-**URL:** https://stackblitz.com/github/bharathk2498/migrationgpt
+**URL:** https://stackblitz.com/github/northleaf-studio/migrationgpt
 
 **Features:**
 - ✅ Instant load (no wait)
@@ -96,7 +96,7 @@ Access MigrationGPT directly without any installation:
 ---
 
 #### Gitpod (Cloud IDE)
-**URL:** https://gitpod.io/#https://github.com/bharathk2498/migrationgpt
+**URL:** https://gitpod.io/#https://github.com/northleaf-studio/migrationgpt
 
 **Features:**
 - ✅ Full Linux environment
@@ -169,7 +169,7 @@ Access MigrationGPT directly without any installation:
 
 ### Method 2: GitHub Pages (Fastest)
 
-1. **Open:** https://bharathk2498.github.io/migrationgpt
+1. **Open:** https://northleaf-studio.github.io/migrationgpt
 2. **Upload:** Your file
 3. **View:** UI and file handling
 4. **Note:** Demo mode only
@@ -180,7 +180,7 @@ Access MigrationGPT directly without any installation:
 
 ### Method 3: Development (Full Control)
 
-1. **Visit:** https://github.com/bharathk2498/migrationgpt
+1. **Visit:** https://github.com/northleaf-studio/migrationgpt
 2. **Click:** Code → Codespaces → Create
 3. **Run:** `docker-compose up -d`
 4. **Access:** Forwarded port 3000
@@ -194,16 +194,16 @@ Access MigrationGPT directly without any installation:
 Deploy your own instance:
 
 ### Deploy to Render
-[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/bharathk2498/migrationgpt)
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/northleaf-studio/migrationgpt)
 
 ### Deploy to Railway
 [![Deploy on Railway](https://railway.app/button.svg)](https://railway.app/template/migrationgpt)
 
 ### Deploy to Vercel (Frontend)
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/bharathk2498/migrationgpt)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/northleaf-studio/migrationgpt)
 
 ### Deploy to Netlify (Frontend)
-[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/bharathk2498/migrationgpt)
+[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/northleaf-studio/migrationgpt)
 
 ---
 
@@ -304,7 +304,7 @@ https://migrationgpt.vercel.app
 
 **Development URL:**
 ```
-https://github.com/bharathk2498/migrationgpt
+https://github.com/northleaf-studio/migrationgpt
 → Code → Codespaces → Create
 ```
 

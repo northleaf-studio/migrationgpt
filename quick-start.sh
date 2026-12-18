@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # MigrationGPT - One-Command Installer
-# Usage: curl -fsSL https://raw.githubusercontent.com/bharathk2498/migrationgpt/main/quick-start.sh | bash
+# Usage: curl -fsSL https://raw.githubusercontent.com/northleaf-studio/migrationgpt/main/quick-start.sh | bash
 
 set -e
 
@@ -45,7 +45,7 @@ mkdir -p "$TMP_DIR"
 cd "$TMP_DIR"
 
 echo "${BLUE}Downloading MigrationGPT...${NC}"
-curl -L https://github.com/bharathk2498/migrationgpt/archive/refs/heads/main.zip -o migrationgpt.zip
+curl -L https://github.com/northleaf-studio/migrationgpt/archive/refs/heads/main.zip -o migrationgpt.zip
 
 echo "${BLUE}Extracting files...${NC}"
 unzip -q migrationgpt.zip

@@ -5,7 +5,7 @@
 ### Mac / Linux / WSL
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/bharathk2498/migrationgpt/main/quick-start.sh | bash
+curl -fsSL https://raw.githubusercontent.com/northleaf-studio/migrationgpt/main/quick-start.sh | bash
 ```
 
 **What this does:**
@@ -22,12 +22,12 @@ curl -fsSL https://raw.githubusercontent.com/bharathk2498/migrationgpt/main/quic
 ### Windows (PowerShell)
 
 ```powershell
-iwr -useb https://raw.githubusercontent.com/bharathk2498/migrationgpt/main/quick-start.bat | iex
+iwr -useb https://raw.githubusercontent.com/northleaf-studio/migrationgpt/main/quick-start.bat | iex
 ```
 
 **Or download and run:**
 
-1. Download: [quick-start.bat](https://raw.githubusercontent.com/bharathk2498/migrationgpt/main/quick-start.bat)
+1. Download: [quick-start.bat](https://raw.githubusercontent.com/northleaf-studio/migrationgpt/main/quick-start.bat)
 2. Double-click to run
 3. Wait 2-3 minutes
 4. Open http://localhost:3000
@@ -48,14 +48,14 @@ docker run -d -p 3000:3000 --name migrationgpt-ui \
 
 ```bash
 # Pull and run in one command
-docker compose -f https://raw.githubusercontent.com/bharathk2498/migrationgpt/main/docker-compose.yml up -d
+docker compose -f https://raw.githubusercontent.com/northleaf-studio/migrationgpt/main/docker-compose.yml up -d
 ```
 
 ---
 
 ## GitHub Codespaces (Zero Local Install)
 
-1. Go to: https://github.com/bharathk2498/migrationgpt
+1. Go to: https://github.com/northleaf-studio/migrationgpt
 2. Click **Code** → **Codespaces** → **Create codespace**
 3. Wait for environment to load
 4. Run: `docker-compose up -d`
@@ -70,7 +70,7 @@ docker compose -f https://raw.githubusercontent.com/bharathk2498/migrationgpt/ma
 ### StackBlitz
 
 ```
-https://stackblitz.com/github/bharathk2498/migrationgpt
+https://stackblitz.com/github/northleaf-studio/migrationgpt
 ```
 
 Click the link → Instant dev environment in browser!
@@ -78,7 +78,7 @@ Click the link → Instant dev environment in browser!
 ### CodeSandbox
 
 ```
-https://codesandbox.io/p/github/bharathk2498/migrationgpt/main
+https://codesandbox.io/p/github/northleaf-studio/migrationgpt/main
 ```
 
 ---
@@ -88,12 +88,12 @@ https://codesandbox.io/p/github/bharathk2498/migrationgpt/main
 ### One-Click Launch
 
 ```
-https://gitpod.io/#https://github.com/bharathk2498/migrationgpt
+https://gitpod.io/#https://github.com/northleaf-studio/migrationgpt
 ```
 
 **Or add prefix to GitHub URL:**
 ```
-gitpod.io/#https://github.com/bharathk2498/migrationgpt
+gitpod.io/#https://github.com/northleaf-studio/migrationgpt
 ```
 
 ---
@@ -102,7 +102,7 @@ gitpod.io/#https://github.com/bharathk2498/migrationgpt
 
 1. Go to https://replit.com
 2. Click **Import from GitHub**
-3. Enter: `bharathk2498/migrationgpt`
+3. Enter: `northleaf-studio/migrationgpt`
 4. Click **Import**
 5. Click **Run**
 
@@ -119,11 +119,11 @@ npx vercel --prod
 ```
 
 **Or one-click:**
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/bharathk2498/migrationgpt)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/northleaf-studio/migrationgpt)
 
 ### Netlify
 
-[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/bharathk2498/migrationgpt)
+[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/northleaf-studio/migrationgpt)
 
 ---
 
@@ -133,12 +133,12 @@ npx vercel --prod
 
 ```bash
 # Frontend
-docker pull bharathk2498/migrationgpt-frontend:latest
-docker run -d -p 3000:3000 bharathk2498/migrationgpt-frontend:latest
+docker pull northleaf-studio/migrationgpt-frontend:latest
+docker run -d -p 3000:3000 northleaf-studio/migrationgpt-frontend:latest
 
 # Backend
-docker pull bharathk2498/migrationgpt-backend:latest
-docker run -d -p 8000:8000 bharathk2498/migrationgpt-backend:latest
+docker pull northleaf-studio/migrationgpt-backend:latest
+docker run -d -p 8000:8000 northleaf-studio/migrationgpt-backend:latest
 ```
 
 ---
@@ -189,7 +189,7 @@ docker stop $(docker ps -aq)
 **Solution:**
 ```bash
 # Manual clone
-git clone https://github.com/bharathk2498/migrationgpt.git
+git clone https://github.com/northleaf-studio/migrationgpt.git
 cd migrationgpt
 docker-compose up -d
 ```
@@ -221,8 +221,8 @@ docker system prune -a
 
 ## Support
 
-- **Issues:** https://github.com/bharathk2498/migrationgpt/issues
-- **Discussions:** https://github.com/bharathk2498/migrationgpt/discussions
+- **Issues:** https://github.com/northleaf-studio/migrationgpt/issues
+- **Discussions:** https://github.com/northleaf-studio/migrationgpt/discussions
 - **Email:** bharath@example.com
 
 ---

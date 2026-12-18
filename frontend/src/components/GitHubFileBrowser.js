@@ -10,7 +10,7 @@ function GitHubFileBrowser({ onFileSelect, selectedFile }) {
   const [customUrl, setCustomUrl] = useState('');
 
   const defaultRepo = {
-    owner: 'bharathk2498',
+    owner: 'northleaf-studio',
     repo: 'migrationgpt',
     path: 'samples'
   };

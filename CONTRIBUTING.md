@@ -14,7 +14,7 @@ Thank you for your interest in contributing to MigrationGPT! This document provi
 
 ```bash
 # Clone repository
-git clone https://github.com/bharathk2498/migrationgpt.git
+git clone https://github.com/northleaf-studio/migrationgpt.git
 cd migrationgpt
 
 # Create virtual environment
@@ -146,7 +146,7 @@ Reviewers will check for:
 ## Questions?
 
 Feel free to open an issue or reach out to:
-- GitHub: [@bharathk2498](https://github.com/bharathk2498)
+- GitHub: [@northleaf-studio](https://github.com/northleaf-studio)
 - Email: bharath@example.com
 
 ## License

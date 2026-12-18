@@ -4,7 +4,7 @@
 
 ### Step 1: Clone
 ```bash
-git clone https://github.com/bharathk2498/migrationgpt.git
+git clone https://github.com/northleaf-studio/migrationgpt.git
 cd migrationgpt
 ```
 
@@ -363,8 +363,8 @@ docker-compose restart backend
 - **DEPLOYMENT**: Production setup
 
 ### Support
-- **GitHub Issues**: https://github.com/bharathk2498/migrationgpt/issues
-- **Discussions**: https://github.com/bharathk2498/migrationgpt/discussions
+- **GitHub Issues**: https://github.com/northleaf-studio/migrationgpt/issues
+- **Discussions**: https://github.com/northleaf-studio/migrationgpt/discussions
 
 ### Check Logs
 ```bash

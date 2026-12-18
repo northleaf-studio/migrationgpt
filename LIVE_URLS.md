@@ -3,7 +3,7 @@
 ## 🚀 Instant Access (No Setup Required)
 
 ### Primary Demo URL
-**GitHub Pages:** https://bharathk2498.github.io/migrationgpt
+**GitHub Pages:** https://northleaf-studio.github.io/migrationgpt
 
 ✅ **Features:**
 - Upload infrastructure files directly
@@ -22,7 +22,7 @@
 
 **One-Click Deploy:**
 
-[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/bharathk2498/migrationgpt)
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/northleaf-studio/migrationgpt)
 
 **After deployment, you'll get:**
 - Your own URL: `https://your-app.onrender.com`
@@ -39,7 +39,7 @@
 
 **One-Click Deploy:**
 
-[![Deploy on Railway](https://railway.app/button.svg)](https://railway.app/new/template?template=https://github.com/bharathk2498/migrationgpt)
+[![Deploy on Railway](https://railway.app/button.svg)](https://railway.app/new/template?template=https://github.com/northleaf-studio/migrationgpt)
 
 **After deployment:**
 - Your URL: `https://your-app.up.railway.app`
@@ -55,7 +55,7 @@
 
 **One-Click Deploy:**
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/bharathk2498/migrationgpt)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/northleaf-studio/migrationgpt)
 
 **After deployment:**
 - Your URL: `https://your-app.vercel.app`
@@ -72,7 +72,7 @@
 ### GitHub Codespaces (Full IDE)
 
 **Access:**
-1. Visit: https://github.com/bharathk2498/migrationgpt
+1. Visit: https://github.com/northleaf-studio/migrationgpt
 2. Click: **Code** → **Codespaces** → **Create codespace**
 3. Wait 2 minutes for environment setup
 4. Run: `docker-compose up -d`
@@ -88,7 +88,7 @@
 
 ### StackBlitz (Instant Preview)
 
-**URL:** https://stackblitz.com/github/bharathk2498/migrationgpt
+**URL:** https://stackblitz.com/github/northleaf-studio/migrationgpt
 
 **Features:**
 - Instant load
@@ -100,7 +100,7 @@
 
 ### Gitpod (Cloud IDE)
 
-**URL:** https://gitpod.io/#https://github.com/bharathk2498/migrationgpt
+**URL:** https://gitpod.io/#https://github.com/northleaf-studio/migrationgpt
 
 **Features:**
 - Full Linux environment
@@ -116,12 +116,12 @@ Scan to access instantly:
 
 **GitHub Pages Demo:**
 ```
-https://bharathk2498.github.io/migrationgpt
+https://northleaf-studio.github.io/migrationgpt
 ```
 
 **GitHub Repository:**
 ```
-https://github.com/bharathk2498/migrationgpt
+https://github.com/northleaf-studio/migrationgpt
 ```
 
 ---
@@ -131,7 +131,7 @@ https://github.com/bharathk2498/migrationgpt
 ### I want to...
 
 **Just see the UI and upload files**
-→ Use: https://bharathk2498.github.io/migrationgpt
+→ Use: https://northleaf-studio.github.io/migrationgpt
 
 **Get full AI analysis with real results**
 → Deploy to: Render or Railway (click buttons above)
@@ -150,19 +150,19 @@ https://github.com/bharathk2498/migrationgpt
 ## 🚀 Fastest Path to Live URL
 
 ### Option 1: Immediate Access (30 seconds)
-1. Open: https://bharathk2498.github.io/migrationgpt
+1. Open: https://northleaf-studio.github.io/migrationgpt
 2. Upload your file
 3. See the UI and demo results
 
 ### Option 2: Full Deployment (5 minutes)
-1. Click: [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/bharathk2498/migrationgpt)
+1. Click: [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/northleaf-studio/migrationgpt)
 2. Sign in with GitHub
 3. Click "Deploy"
 4. Wait 5 minutes
 5. Get your URL: `https://your-app.onrender.com`
 
 ### Option 3: Development (2 minutes)
-1. Visit: https://github.com/bharathk2498/migrationgpt
+1. Visit: https://github.com/northleaf-studio/migrationgpt
 2. Click: Code → Codespaces → Create
 3. Run: `docker-compose up -d`
 4. Access forwarded port
@@ -206,7 +206,7 @@ https://github.com/bharathk2498/migrationgpt
 
 **For quick demos:**
 ```
-https://bharathk2498.github.io/migrationgpt
+https://northleaf-studio.github.io/migrationgpt
 ```
 
 **For full features (after you deploy):**
@@ -218,15 +218,15 @@ https://your-app.vercel.app
 
 **For development:**
 ```
-https://github.com/bharathk2498/migrationgpt
+https://github.com/northleaf-studio/migrationgpt
 ```
 
 ---
 
 ## 📞 Need Help?
 
-- **Issues:** https://github.com/bharathk2498/migrationgpt/issues
-- **Discussions:** https://github.com/bharathk2498/migrationgpt/discussions
+- **Issues:** https://github.com/northleaf-studio/migrationgpt/issues
+- **Discussions:** https://github.com/northleaf-studio/migrationgpt/discussions
 - **Documentation:** See repository README
 
 ---
@@ -234,7 +234,7 @@ https://github.com/bharathk2498/migrationgpt
 ## ✅ Ready to Use!
 
 **Instant demo:**
-https://bharathk2498.github.io/migrationgpt
+https://northleaf-studio.github.io/migrationgpt
 
 **Deploy your own:**
 Click the deploy buttons above

@@ -34,7 +34,7 @@ mkdir "%TMP_DIR%"
 cd /d "%TMP_DIR%"
 
 echo Downloading MigrationGPT...
-powershell -Command "Invoke-WebRequest -Uri 'https://github.com/bharathk2498/migrationgpt/archive/refs/heads/main.zip' -OutFile 'migrationgpt.zip'"
+powershell -Command "Invoke-WebRequest -Uri 'https://github.com/northleaf-studio/migrationgpt/archive/refs/heads/main.zip' -OutFile 'migrationgpt.zip'"
 
 if errorlevel 1 (
     echo ERROR: Failed to download

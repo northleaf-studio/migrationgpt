@@ -171,4 +171,4 @@ resource "aws_instance" "test" {
 ## Need Help?
 
 Check the main README or open an issue:
-https://github.com/bharathk2498/migrationgpt/issues
+https://github.com/northleaf-studio/migrationgpt/issues

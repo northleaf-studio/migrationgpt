@@ -32,7 +32,7 @@ ClientPulse is a premium real-time project monitoring dashboard that provides cl
 
 ## **🚀 Live Demo**
 
-**Access the dashboard:** https://bharathk2498.github.io/migrationgpt/clientpulse/
+**Access the dashboard:** https://northleaf-studio.github.io/migrationgpt/clientpulse/
 
 ### **Demo Project: PG&E Elderberry Modernization**
 - Budget: $76,000 (8-week pilot)
@@ -162,7 +162,7 @@ Update line 264:
 ### GitHub Pages (Current)
 ```bash
 # Already deployed at:
-https://bharathk2498.github.io/migrationgpt/clientpulse/
+https://northleaf-studio.github.io/migrationgpt/clientpulse/
 ```
 
 ### Custom Domain
@@ -173,7 +173,7 @@ https://bharathk2498.github.io/migrationgpt/clientpulse/
 ### Self-Hosting
 ```bash
 # Clone repository
-git clone https://github.com/bharathk2498/migrationgpt.git
+git clone https://github.com/northleaf-studio/migrationgpt.git
 
 # Navigate to clientpulse
 cd migrationgpt/clientpulse
@@ -230,7 +230,7 @@ MIT License - Free for commercial use
 **Bharath Kumar**
 - Role: Project Manager, Trianz Digital Consulting
 - Project: PG&E Elderberry Modernization
-- GitHub: [@bharathk2498](https://github.com/bharathk2498)
+- GitHub: [@northleaf-studio](https://github.com/northleaf-studio)
 
 ## **🙏 Acknowledgments**
 
@@ -246,6 +246,6 @@ Built for **Trianz Digital Consulting** to provide clients with world-class proj
 
 **⭐ Star this repo if you find it useful!**
 
-**🔗 Live Demo:** https://bharathk2498.github.io/migrationgpt/clientpulse/
+**🔗 Live Demo:** https://northleaf-studio.github.io/migrationgpt/clientpulse/
 
 **📧 Questions?** Open an issue or contact Bharath Kumar

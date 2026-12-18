@@ -5,7 +5,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Docker](https://img.shields.io/badge/docker-ready-brightgreen.svg)](https://www.docker.com/)
-[![GitHub](https://img.shields.io/badge/github-enterprise-blue.svg)](https://github.com/bharathk2498/migrationgpt)
+[![GitHub](https://img.shields.io/badge/github-enterprise-blue.svg)](https://github.com/northleaf-studio/migrationgpt)
 
 Transform legacy infrastructure analysis from **40+ hours to 8 minutes** with intelligent automation.
 
@@ -16,13 +16,13 @@ Transform legacy infrastructure analysis from **40+ hours to 8 minutes** with in
 ### Mac / Linux / WSL
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/bharathk2498/migrationgpt/main/quick-start.sh | bash
+curl -fsSL https://raw.githubusercontent.com/northleaf-studio/migrationgpt/main/quick-start.sh | bash
 ```
 
 ### Windows (PowerShell as Admin)
 
 ```powershell
-iwr https://raw.githubusercontent.com/bharathk2498/migrationgpt/main/quick-start.bat -OutFile quick-start.bat; .\\quick-start.bat
+iwr https://raw.githubusercontent.com/northleaf-studio/migrationgpt/main/quick-start.bat -OutFile quick-start.bat; .\\quick-start.bat
 ```
 
 **That's it!** Open http://localhost:3000 in 2-3 minutes.
@@ -33,7 +33,7 @@ iwr https://raw.githubusercontent.com/bharathk2498/migrationgpt/main/quick-start
 
 ### GitHub Codespaces (Recommended)
 
-1. Go to https://github.com/bharathk2498/migrationgpt
+1. Go to https://github.com/northleaf-studio/migrationgpt
 2. Click **Code** → **Codespaces** → **Create codespace**
 3. Wait 2 minutes
 4. Run: `docker-compose up -d`
@@ -45,14 +45,14 @@ iwr https://raw.githubusercontent.com/bharathk2498/migrationgpt/main/quick-start
 
 Instant preview in browser:
 ```
-https://stackblitz.com/github/bharathk2498/migrationgpt
+https://stackblitz.com/github/northleaf-studio/migrationgpt
 ```
 
 ### Gitpod
 
 One-click cloud IDE:
 ```
-https://gitpod.io/#https://github.com/bharathk2498/migrationgpt
+https://gitpod.io/#https://github.com/northleaf-studio/migrationgpt
 ```
 
 ---
@@ -73,7 +73,7 @@ https://gitpod.io/#https://github.com/bharathk2498/migrationgpt
 
 ### Step 1: Start Application
 ```bash
-curl -fsSL https://raw.githubusercontent.com/bharathk2498/migrationgpt/main/quick-start.sh | bash
+curl -fsSL https://raw.githubusercontent.com/northleaf-studio/migrationgpt/main/quick-start.sh | bash
 ```
 
 ### Step 2: Open Dashboard
@@ -82,7 +82,7 @@ http://localhost:3000
 ```
 
 ### Step 3: Select Sample File
-- Files auto-load from `bharathk2498/migrationgpt/samples`
+- Files auto-load from `northleaf-studio/migrationgpt/samples`
 - Click `sample-infrastructure.tf`
 - Enter project name
 - Click "Start AI Analysis"
@@ -193,7 +193,7 @@ Once started, access:
 ### Web Interface
 
 1. Open http://localhost:3000
-2. See files from `bharathk2498/migrationgpt/samples`
+2. See files from `northleaf-studio/migrationgpt/samples`
 3. Click `sample-infrastructure.tf`
 4. Enter project name: "AWS Migration"
 5. Click "Start AI Analysis"
@@ -218,7 +218,7 @@ curl -X POST http://localhost:8000/api/analyze \\
 ### Standard Git Clone
 
 ```bash
-git clone https://github.com/bharathk2498/migrationgpt.git
+git clone https://github.com/northleaf-studio/migrationgpt.git
 cd migrationgpt
 docker-compose up -d
 ```
@@ -226,12 +226,12 @@ docker-compose up -d
 ### Docker Compose from URL
 
 ```bash
-docker compose -f https://raw.githubusercontent.com/bharathk2498/migrationgpt/main/docker-compose.yml up -d
+docker compose -f https://raw.githubusercontent.com/northleaf-studio/migrationgpt/main/docker-compose.yml up -d
 ```
 
 ### Manual Download
 
-1. Download: https://github.com/bharathk2498/migrationgpt/archive/refs/heads/main.zip
+1. Download: https://github.com/northleaf-studio/migrationgpt/archive/refs/heads/main.zip
 2. Extract the zip file
 3. Open terminal in extracted folder
 4. Run: `docker-compose up -d`
@@ -382,8 +382,8 @@ Give a ⭐ if this project helped you!
 **Bharath K**  
 AI Transformation Architect | 15+ Years Cloud & Security
 
-- GitHub: [@bharathk2498](https://github.com/bharathk2498)
-- LinkedIn: [Bharath K](https://linkedin.com/in/bharathk2498)
+- GitHub: [@northleaf-studio](https://github.com/northleaf-studio)
+- LinkedIn: [Bharath K](https://linkedin.com/in/northleaf-studio)
 - Portfolio: 9+ Production AI/Security Tools
 
 ---
@@ -401,8 +401,8 @@ AI Transformation Architect | 15+ Years Cloud & Security
 
 ## 📞 Support
 
-- **Issues:** [GitHub Issues](https://github.com/bharathk2498/migrationgpt/issues)
-- **Discussions:** [GitHub Discussions](https://github.com/bharathk2498/migrationgpt/discussions)
+- **Issues:** [GitHub Issues](https://github.com/northleaf-studio/migrationgpt/issues)
+- **Discussions:** [GitHub Discussions](https://github.com/northleaf-studio/migrationgpt/discussions)
 - **Email:** bharath@example.com
 
 ---
@@ -413,16 +413,16 @@ AI Transformation Architect | 15+ Years Cloud & Security
 
 ```bash
 # Mac/Linux
-curl -fsSL https://raw.githubusercontent.com/bharathk2498/migrationgpt/main/quick-start.sh | bash
+curl -fsSL https://raw.githubusercontent.com/northleaf-studio/migrationgpt/main/quick-start.sh | bash
 
 # Windows
-iwr https://raw.githubusercontent.com/bharathk2498/migrationgpt/main/quick-start.bat -OutFile quick-start.bat; .\\quick-start.bat
+iwr https://raw.githubusercontent.com/northleaf-studio/migrationgpt/main/quick-start.bat -OutFile quick-start.bat; .\\quick-start.bat
 ```
 
 ### Traditional Way
 
 ```bash
-git clone https://github.com/bharathk2498/migrationgpt.git
+git clone https://github.com/northleaf-studio/migrationgpt.git
 cd migrationgpt
 docker-compose up -d
 ```
@@ -430,7 +430,7 @@ docker-compose up -d
 ### Cloud Way (No Install)
 
 ```
-https://gitpod.io/#https://github.com/bharathk2498/migrationgpt
+https://gitpod.io/#https://github.com/northleaf-studio/migrationgpt
 ```
 
 **Choose your preferred method and start in minutes!** 🚀

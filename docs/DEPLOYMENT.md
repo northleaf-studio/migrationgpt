@@ -12,7 +12,7 @@
 
 1. Clone repository
 ```bash
-git clone https://github.com/bharathk2498/migrationgpt.git
+git clone https://github.com/northleaf-studio/migrationgpt.git
 cd migrationgpt
 ```
 

@@ -1,7 +1,7 @@
 # 🚀 Premium UI Deployed Successfully!
 
 ## Live URL
-**https://bharathk2498.github.io/migrationgpt/**
+**https://northleaf-studio.github.io/migrationgpt/**
 
 ## Deployment Date
 December 29, 2025
@@ -35,7 +35,7 @@ December 29, 2025
 ### Next Steps
 1. JavaScript files will auto-load from docs folder
 2. GitHub Pages will deploy within 2 minutes
-3. Visit https://bharathk2498.github.io/migrationgpt/
+3. Visit https://northleaf-studio.github.io/migrationgpt/
 
 ## Features Ready
 - ✅ Glassmorphism UI

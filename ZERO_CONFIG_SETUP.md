@@ -7,7 +7,7 @@
 **2 commands. No credentials. No configuration. Just works.**
 
 ```bash
-git clone https://github.com/bharathk2498/migrationgpt.git
+git clone https://github.com/northleaf-studio/migrationgpt.git
 cd migrationgpt && ./start.sh
 ```
 
@@ -238,7 +238,7 @@ Everything works in **under 3 minutes**.
 
 If this saved you time:
 
-https://github.com/bharathk2498/migrationgpt
+https://github.com/northleaf-studio/migrationgpt
 
 ---
 
