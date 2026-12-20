@@ -430,4 +430,4 @@ docker-compose down -v
 
 **Happy Analyzing!** 🚀
 
-*Built with ❤️ by Bharath K*
+*Built with ❤️ by Northleaf Studio*

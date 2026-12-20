@@ -1,6 +1,6 @@
 # ClientPulse - Real-Time Project Intelligence Dashboard
 
-**Enterprise-grade project monitoring platform for Trianz Digital clients**
+**Enterprise-grade project monitoring platform for consulting clients**
 
 ![ClientPulse Dashboard](https://img.shields.io/badge/Status-Live-brightgreen) ![License](https://img.shields.io/badge/License-MIT-blue)
 
@@ -8,7 +8,7 @@
 
 ## **🎯 Overview**
 
-ClientPulse is a premium real-time project monitoring dashboard that provides clients with instant visibility into project health, budget tracking, sprint progress, and team performance. Built for Trianz Digital consulting projects.
+ClientPulse is a premium real-time project monitoring dashboard that provides clients with instant visibility into project health, budget tracking, sprint progress, and team performance. Built for consulting projects.
 
 ## **✨ Features**
 
@@ -34,7 +34,7 @@ ClientPulse is a premium real-time project monitoring dashboard that provides cl
 
 **Access the dashboard:** https://northleaf-studio.github.io/migrationgpt/clientpulse/
 
-### **Demo Project: PG&E Elderberry Modernization**
+### **Demo Project: Sample Cloud Modernization**
 - Budget: $76,000 (8-week pilot)
 - Timeline: 23 days remaining
 - Health Score: 87/100 (Excellent)
@@ -114,10 +114,10 @@ ClientPulse is a premium real-time project monitoring dashboard that provides cl
 
 ## **👥 Team Members**
 
-- **Hariharan P.** - 92% utilization
-- **Vipul Kumar** - 88% utilization
-- **Madhurima S.** - 85% utilization
-- **Bharath K.** - 78% utilization
+- **Alex R.** - 92% utilization
+- **Priya N.** - 88% utilization
+- **Sam T.** - 85% utilization
+- **Jordan L.** - 78% utilization
 
 ## **⚡ Performance**
 
@@ -227,14 +227,12 @@ MIT License - Free for commercial use
 
 ## **👨‍💻 Author**
 
-**Bharath Kumar**
-- Role: Project Manager, Trianz Digital Consulting
-- Project: PG&E Elderberry Modernization
+**Northleaf Studio**
 - GitHub: [@northleaf-studio](https://github.com/northleaf-studio)
 
 ## **🙏 Acknowledgments**
 
-Built for **Trianz Digital Consulting** to provide clients with world-class project transparency.
+Built to provide clients with world-class project transparency.
 
 **Powered by:**
 - Chart.js for beautiful visualizations
@@ -248,4 +246,4 @@ Built for **Trianz Digital Consulting** to provide clients with world-class proj
 
 **🔗 Live Demo:** https://northleaf-studio.github.io/migrationgpt/clientpulse/
 
-**📧 Questions?** Open an issue or contact Bharath Kumar
+**📧 Questions?** Open an issue

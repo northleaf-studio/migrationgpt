@@ -144,7 +144,7 @@ Access MigrationGPT directly without any installation:
 **Access:** Via GitHub repository  
 **Why:** Full control, customization
 
-### For Trianz Demo
+### For Client Demos
 **Use:** Render (primary) + Vercel (backup)  
 **URLs:**
 - Primary: https://migrationgpt.onrender.com

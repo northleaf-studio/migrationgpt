@@ -147,7 +147,6 @@ Reviewers will check for:
 
 Feel free to open an issue or reach out to:
 - GitHub: [@northleaf-studio](https://github.com/northleaf-studio)
-- Email: bharath@example.com
 
 ## License
 

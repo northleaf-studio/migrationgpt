@@ -379,11 +379,9 @@ Give a ⭐ if this project helped you!
 
 ## 👤 Author
 
-**Bharath K**  
-AI Transformation Architect | 15+ Years Cloud & Security
+**Northleaf Studio**  
 
 - GitHub: [@northleaf-studio](https://github.com/northleaf-studio)
-- LinkedIn: [Bharath K](https://linkedin.com/in/northleaf-studio)
 - Portfolio: 9+ Production AI/Security Tools
 
 ---
@@ -403,7 +401,6 @@ AI Transformation Architect | 15+ Years Cloud & Security
 
 - **Issues:** [GitHub Issues](https://github.com/northleaf-studio/migrationgpt/issues)
 - **Discussions:** [GitHub Discussions](https://github.com/northleaf-studio/migrationgpt/discussions)
-- **Email:** bharath@example.com
 
 ---
 

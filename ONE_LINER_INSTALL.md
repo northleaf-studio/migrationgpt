@@ -223,7 +223,6 @@ docker system prune -a
 
 - **Issues:** https://github.com/northleaf-studio/migrationgpt/issues
 - **Discussions:** https://github.com/northleaf-studio/migrationgpt/discussions
-- **Email:** bharath@example.com
 
 ---
 

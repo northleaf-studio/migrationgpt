@@ -170,7 +170,7 @@ function App() {
       {/* Footer */}
       <footer className="app-footer">
         <div className="footer-content">
-          <p>© 2024 MigrationGPT. Built by Bharath K.</p>
+          <p>© 2024 MigrationGPT. Built by Northleaf Studio.</p>
           <div className="footer-links">
             <a href="#">Documentation</a>
             <a href="#">API</a>
